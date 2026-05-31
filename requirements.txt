@@ -1,0 +1,20 @@
+# =====================================================================
+# GD Arena - Group Discussion Practice Simulator
+# Requirements File
+# =====================================================================
+#
+# This project uses ONLY Python standard library modules.
+# No external packages need to be installed.
+#
+# Standard library modules used:
+#   - tkinter       (GUI framework)
+#   - tkinter.ttk   (Themed widgets)
+#   - tkinter.messagebox (Popup dialogs)
+#   - random        (Shuffling turn order, random topic selection)
+#   - datetime      (Session timestamps)
+#
+# Minimum Python version: 3.x
+#
+# To run the project, simply execute:
+#   python main.py
+# =====================================================================
